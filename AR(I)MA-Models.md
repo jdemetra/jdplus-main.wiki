@@ -90,6 +90,17 @@ System.out.println(DoubleSeq.format(ac, "#.####"));
 
 ```
 
-### Advanced algorithms
+## Advanced algorithms
 
+### From finite ACGF to MA polynomial
+
+Given a finite ACGF defined by $\Theta(B)*\Theta(F)$ or, equivalently, by 
+
+$$ \gamma(0)+\sum_{i=1}^q{\gamma_i(z+z^{-1})} $$ 
+
+we want to recover the original MA polynomial. This algorithm is central in the computation of the sum/difference of ARMA model
+
+Several solutions are available. We describe below the solution used by default.
+
+#### Factorization by means of a "modified" companion matrix 
 
