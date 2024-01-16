@@ -98,7 +98,7 @@ $$ \gamma(0)+\sum_{i=1}^q{\gamma_i(z^i+z^{-i})} $$
 
 we want to recover the original MA polynomial. This algorithm is central in the computation of the sum/difference of ARMA model
 
-Several solutions are available. We describe below the solution used by default.
+Several solutions are available. We describe below the solution used by default and the legacy solution implemented in SEATS.
 
 #### 3.1.1 Factorization by means of a "modified" companion matrix 
 
