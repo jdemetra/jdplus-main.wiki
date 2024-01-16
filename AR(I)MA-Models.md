@@ -94,7 +94,7 @@ System.out.println(DoubleSeq.format(ac, "#.####"));
 
 Given a finite ACGF defined by $\Theta(B)*\Theta(F)$ or, equivalently, by 
 
-$$ \gamma(0)+\sum_{i=1}^q{\gamma_i(z+z^{-1})} $$ 
+$$ \gamma(0)+\sum_{i=1}^q{\gamma_i(z^i+z^{-i})} $$ 
 
 we want to recover the original MA polynomial. This algorithm is central in the computation of the sum/difference of ARMA model
 
