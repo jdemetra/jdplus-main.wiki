@@ -143,8 +143,12 @@ z^{q-1}+z^{1-q}
 \end{pmatrix}
 $$
 
-The eigen values of the matrix corresponds to $(u=z+z^{-1})$ and their associated eigen vectors are $\begin{pmatrix}
-1 & z+z^{-1} & z^2+z^{-2} & \cdots & z^{q-1}+z^{1-q} \end{pmatrix}$ or can be defined recursively from $u$
+The eigen values of the matrix corresponds to $(u=z+z^{-1})$ and their associated eigen vectors are 
+
+$$\begin{pmatrix}
+1 & z+z^{-1} & z^2+z^{-2} & \cdots & z^{q-1}+z^{1-q} \end{pmatrix}$$
+
+or can be defined recursively from $u$
 
 $$(v_0=1, v_1=u, v_2=u^2-2, v_k=u*v_{k-1}-v_{k-2})$$
 
