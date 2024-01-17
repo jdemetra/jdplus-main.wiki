@@ -102,7 +102,7 @@ Several solutions are available. We describe below the solution used by default 
 
 #### 3.1.1 Factorization by means of a "modified" companion matrix 
 
-The most robust algorithm to find the roots of the ACGF consists in using its "modified" companion matrix. The roots are derived from those eigen values.
+The most robust algorithm to find the roots of the ACGF consists in using its "modified" companion matrix. The roots are derived from the eigen values of that matrix.
 
 More exactly, considering that 
 
